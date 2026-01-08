@@ -12,7 +12,7 @@ rich>=13.0.0
 
 # Web UI
 flask==3.0.0
-werkzeug==3.0.1
+werkzeug==3.1.5
 
 # Environment variables
 python-dotenv>=1.0.0
